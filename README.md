@@ -18,7 +18,7 @@ SOC teams lose time to detections that were never tested: rules that never fire,
 | DET-004 | Audit trail stopped or deleted | T1562.008 | Critical |
 | DET-005 | MFA device removed, then a sign-in within an hour | T1556.006 | High |
 
-`python -m detections.cli --list` prints each rule with its SPL equivalent.
+`python -m detections.cli data/sample_events.jsonl --list` prints each rule with its SPL equivalent.
 
 ## Run it
 
